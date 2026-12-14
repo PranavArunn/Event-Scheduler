@@ -1,4 +1,4 @@
-# Event Scheduler
+# Event Scheduler - Project of course IBM Java Developer
 
 A menu-driven Java console app for scheduling events across timezones, built with the `java.time` API.
 
